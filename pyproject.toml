@@ -8,6 +8,21 @@ license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = ["pydantic>=2.7", "ruamel.yaml>=0.18"]
 
+keywords = ["yaml", "markdown", "journal", "films", "books", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+
+[project.urls]
+Homepage = "https://github.com/wyrdwon/taste-compendium"
+Issues = "https://github.com/wyrdwon/taste-compendium/issues"
+
 [project.scripts]
 taste = "taste_compendium.cli:main"
 

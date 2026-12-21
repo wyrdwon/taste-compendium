@@ -5,7 +5,7 @@ journal of your own notes per work, and render it all to markdown. The command i
 
 It is opinionated on purpose: six kinds of work, four statuses (`queued`, `active`, `done`,
 `dropped`) and two tiers for finished works (`cut-above`, `notable`). None of that is configurable.
-See [SPEC.md](SPEC.md) for the data model.
+See [SPEC.md](https://github.com/wyrdwon/taste-compendium/blob/main/SPEC.md) for the data model.
 
 ## install
 
