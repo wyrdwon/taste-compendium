@@ -1,0 +1,11 @@
+- date: "2026-11-15"
+  body: |-
+    fixture body, whole work.
+
+- date: "2026-11-16"
+  at: t1:12:30
+  label: a scene
+  see: [film/harry-potter-2001]
+  body: |-
+    fixture body, a timestamp.
+    second line.

@@ -1,0 +1,14 @@
+- date: "2026-11-16"
+  at: S1E2
+  label: second episode
+  body: |-
+    fixture body, an episode.
+
+- date: "2026-11-17"
+  at: S1
+  body: |-
+    fixture body, a season.
+
+- date: "2026-11-17"
+  body: |-
+    fixture body, whole series.

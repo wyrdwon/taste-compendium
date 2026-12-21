@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=schema/board.schema.json
+schema: 1
+notes:
+  album/kind-of-blue-1959:
+    kind: album
+    title: Kind of Blue
+    year: 1959
+    by: [Miles Davis]
+    status: done
+    tier: notable
+    added: "2026-11-15"
+    finished: "2026-11"
+    release_type: album
+    ids: {musicbrainz: abc}
+
+  book/the-hobbit-1937:
+    kind: book
+    title: The Hobbit
+    year: 1937
+    by: [J. R. R. Tolkien]
+    status: active
+    added: "2026-11-15"
+    read_in: en
+
+  film/harry-potter-2001:
+    kind: film
+    title: Harry Potter
+    year: 2001
+    by: [Chris Columbus, Alfonso Cuarón, Mike Newell, David Yates]
+    status: queued
+    added: "2026-11-15"
+    scope: collection
+    to: 2011
+    parts: 8
+
+  film/minari-2020:
+    kind: film
+    title: Minari
+    year: 2020
+    by: [Lee Isaac Chung]
+    status: done
+    tier: cut-above
+    added: "2026-11-15"
+    language: ko
+
+  game/tetris-1985:
+    kind: game
+    title: Tetris
+    year: 1985
+    by: [Alexey Pajitnov]
+    status: dropped
+    added: "2026-11-15"
+    platforms: [Game Boy]
+
+  painting/the-starry-night-1889:
+    kind: painting
+    title: The Starry Night
+    year: 1889
+    by: [Vincent van Gogh]
+    status: queued
+    added: "2026-11-15"
+    medium: oil on canvas
+    held_at: MoMA
+    seen: reproduction
+
+  series/example-show-2020:
+    kind: series
+    title: 'Example: Show'
+    year: 2020
+    by: [Ada Example]
+    status: active
+    added: "2026-11-15"
+    seasons: 3
+    seasons_done: 1
+    ended: null
